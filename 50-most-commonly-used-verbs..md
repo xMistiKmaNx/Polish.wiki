@@ -705,3 +705,239 @@ ują (They buy)
         - Będziemy odpowiadać (We will answer)
         - Będziecie odpowiadać (You will answer)
         - Będą odpowiadać (They will answer)
+
+1. wierzyć - to believe
+   - Present Tense:
+     - Wierzę (I believe)
+     - Wierzysz (You believe)
+     - Wierzy (He/She/It believes)
+     - Wierzymy (We believe)
+     - Wierzycie (You believe)
+     - Wierzą (They believe)
+   - Past Tense:
+     - Wierzyłem/Wierzyłam (I believed)
+     - Wierzyłeś/Wierzyłaś (You believed)
+     - Wierzył/Wierzyła (He/She/It believed)
+     - Wierzyliśmy/Wierzyłyśmy (We believed)
+     - Wierzyliście/Wierzyłyście (You believed)
+     - Wierzyli/Wierzyły (They believed)
+   - Future Tense:
+     - Będę wierzył/Wierzyła (I will believe)
+     - Będziesz wierzył/Wierzyła (You will believe)
+     - Będzie wierzył/Wierzyła (He/She/It will believe)
+     - Będziemy wierzyć (We will believe)
+     - Będziecie wierzyć (You will believe)
+     - Będą wierzyć (They will believe)
+
+2. czytać - to read
+   - Present Tense:
+     - Czytam (I read)
+     - Czytasz (You read)
+     - Czyta (He/She/It reads)
+     - Czytamy (We read)
+     - Czytacie (You read)
+     - Czytają (They read)
+   - Past Tense:
+     - Czytałem/Czytałam (I read)
+     - Czytałeś/Czytałaś (You read)
+     - Czytał/Czytała (He/She/It read)
+     - Czytaliśmy/Czytałyśmy (We read)
+     - Czytaliście/Czytałyście (You read)
+     - Czytali/Czytały (They read)
+   - Future Tense:
+     - Będę czytał/Czytała (I will read)
+     - Będziesz czytał/Czytała (You will read)
+     - Będzie czytał/Czytała (He/She/It will read)
+     - Będziemy czytać (We will read)
+     - Będziecie czytać (You will read)
+     - Będą czytać (They will read)
+
+3. pamiętać - to remember
+   - Present Tense:
+     - Pamiętam (I remember)
+     - Pamiętasz (You remember)
+     - Pamięta (He/She/It remembers)
+     - Pamiętamy (We remember)
+     - Pamiętacie (You remember)
+     - Pamiętają (They remember)
+   - Past Tense:
+     - Pamiętałem/Pamiętałam (I remembered)
+     - Pamiętałeś/Pamiętałaś (You remembered)
+     - Pamiętał/Pamiętała (He/She/It remembered)
+     - Pamiętaliśmy/Pamiętałyśmy (We remembered)
+     - Pamiętaliście/Pamiętałyście (You remembered)
+     - Pamiętali/Pamięta
+
+ły (They remembered)
+   - Future Tense:
+     - Będę pamiętał/Pamiętała (I will remember)
+     - Będziesz pamiętał/Pamiętała (You will remember)
+     - Będzie pamiętał/Pamiętała (He/She/It will remember)
+     - Będziemy pamiętać (We will remember)
+     - Będziecie pamiętać (You will remember)
+     - Będą pamiętać (They will remember)
+
+4. przyjść - to come
+   - Present Tense:
+     - Przychodzę (I come)
+     - Przychodzisz (You come)
+     - Przychodzi (He/She/It comes)
+     - Przychodzimy (We come)
+     - Przychodzicie (You come)
+     - Przychodzą (They come)
+   - Past Tense:
+     - Przyszedłem/Przyszłam (I came)
+     - Przyszedłeś/Przyszłaś (You came)
+     - Przyszedł/Przyszła (He/She/It came)
+     - Przyszliśmy/Przyszłyśmy (We came)
+     - Przyszliście/Przyszłyście (You came)
+     - Przyszli/Przyszły (They came)
+   - Future Tense:
+     - Przyjdę (I will come)
+     - Przyjdziesz (You will come)
+     - Przyjdzie (He/She/It will come)
+     - Przyjdziemy (We will come)
+     - Przyjdziecie (You will come)
+     - Przyjdą (They will come)
+
+5. zrozumieć - to understand
+   - Present Tense:
+     - Zrozumiem (I understand)
+     - Zrozumiesz (You understand)
+     - Zrozumie (He/She/It understands)
+     - Zrozumiemy (We understand)
+     - Zrozumiecie (You understand)
+     - Zrozumieją (They understand)
+   - Past Tense:
+     - Zrozumiałem/Zrozumiałam (I understood)
+     - Zrozumiałeś/Zrozumiałaś (You understood)
+     - Zrozumiał/Zrozumiała (He/She/It understood)
+     - Zrozumieliśmy/Zrozumiałyśmy (We understood)
+     - Zrozumieliście/Zrozumiałyście (You understood)
+     - Zrozumieli/Zrozumiały (They understood)
+   - Future Tense:
+     - Zrozumiem (I will understand)
+     - Zrozumiesz (You will understand)
+     - Zrozumie (He/She/It will understand)
+     - Zrozumiemy (We will understand)
+     - Zrozumiecie (You will understand)
+     - Zrozumieją (They will understand)
+
+6. robić - to do/make
+   - Present Tense:
+     - Robię (I do/make)
+     - Robisz (You do/make)
+     - Robi (He/She/It does/makes)
+     - Robimy (We do/make)
+     - Robicie (You do/make)
+     - Robią (They do/make)
+   - Past Tense:
+     - Robiłem/Robiłam (I did/made)
+     - Rob
+
+iłeś/Robiłaś (You did/made)
+     - Robił/Robiła (He/She/It did/made)
+     - Robiliśmy/Robiłyśmy (We did/made)
+     - Robiliście/Robiłyście (You did/made)
+     - Robili/Robiły (They did/made)
+   - Future Tense:
+     - Będę robił/Robiła (I will do/make)
+     - Będziesz robił/Robiła (You will do/make)
+     - Będzie robił/Robiła (He/She/It will do/make)
+     - Będziemy robić (We will do/make)
+     - Będziecie robić (You will do/make)
+     - Będą robić (They will do/make)
+
+7. wstać - to get up
+   - Present Tense:
+     - Wstaję (I get up)
+     - Wstajesz (You get up)
+     - Wstaje (He/She/It gets up)
+     - Wstajemy (We get up)
+     - Wstajecie (You get up)
+     - Wstają (They get up)
+   - Past Tense:
+     - Wstałem/Wstałam (I got up)
+     - Wstałeś/Wstałaś (You got up)
+     - Wstał/Wstała (He/She/It got up)
+     - Wstaliśmy/Wstałyśmy (We got up)
+     - Wstaliście/Wstałyście (You got up)
+     - Wstali/Wstały (They got up)
+   - Future Tense:
+     - Wstanę (I will get up)
+     - Wstaniesz (You will get up)
+     - Wstanie (He/She/It will get up)
+     - Wstanę (We will get up)
+     - Wstanęcie (You will get up)
+     - Wstaną (They will get up)
+
+8. wziąć - to take
+   - Present Tense:
+     - Biorę (I take)
+     - Bierzesz (You take)
+     - Bierze (He/She/It takes)
+     - Bierzemy (We take)
+     - Bierzecie (You take)
+     - Biorą (They take)
+   - Past Tense:
+     - Wziąłem/Wzięłam (I took)
+     - Wziąłeś/Wzięłaś (You took)
+     - Wziął/Wzięła (He/She/It took)
+     - Wzięliśmy/Wzięłyśmy (We took)
+     - Wzięliście/Wzięłyście (You took)
+     - Wzięli/Wzięły (They took)
+   - Future Tense:
+     - Wezmę (I will take)
+     - Weźmiesz (You will take)
+     - Weźmie (He/She/It will take)
+     - Weźmiemy (We will take)
+     - Weźmiecie (You will take)
+     - Wezmą (They will take)
+
+9. zjeść - to eat
+   - Present Tense:
+     - Jem (I eat)
+     - Jesz (You eat)
+     - Je (He/She/It eats)
+     - Jemy (We eat)
+     - Jecie (You eat)
+     - Jedzą (They eat)
+
+
+   - Past Tense:
+     - Jadłem/Jadłam (I ate)
+     - Jadłeś/Jadłaś (You ate)
+     - Jadł/Jadła (He/She/It ate)
+     - Jedliśmy/Jadłyśmy (We ate)
+     - Jedliście/Jadłyście (You ate)
+     - Jedli/Jadły (They ate)
+   - Future Tense:
+     - Będę jadł/Jadła (I will eat)
+     - Będziesz jadł/Jadła (You will eat)
+     - Będzie jadł/Jadła (He/She/It will eat)
+     - Będziemy jeść (We will eat)
+     - Będziecie jeść (You will eat)
+     - Będą jedli/Jadły (They will eat)
+
+10. pić - to drink
+    - Present Tense:
+      - Piję (I drink)
+      - Pijesz (You drink)
+      - Pije (He/She/It drinks)
+      - Pijemy (We drink)
+      - Pijecie (You drink)
+      - Piją (They drink)
+    - Past Tense:
+      - Piłem/Piłam (I drank)
+      - Piłeś/Piłaś (You drank)
+      - Pił/Piła (He/She/It drank)
+      - Piliśmy/Piłyśmy (We drank)
+      - Piliście/Piłyście (You drank)
+      - Pili/Piły (They drank)
+    - Future Tense:
+      - Będę pił/Piła (I will drink)
+      - Będziesz pił/Piła (You will drink)
+      - Będzie pił/Piła (He/She/It will drink)
+      - Będziemy pić (We will drink)
+      - Będziecie pić (You will drink)
+      - Będą pili/Piły (They will drink)
