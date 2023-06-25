@@ -689,7 +689,8 @@ ują (They buy)
       - Odpowiadasz (You answer)
       - Odpowiada (He/She/It answers)
       - Odpowiadamy (We answer)
-      - Odpowiadać
+      - Odpowiadacie (You answer) 
+      - Odpowiadają (They Answer) 
     - Past Tense:
         Odpowiadałem/Odpowiadałam (I answered)
         Odpowiadałeś/Odpowiadałaś (You answered)
