@@ -1,7 +1,7 @@
 <details>
 
 <summary>1. być - to be</summary>
-   - Present Tense:
+   <summary>- Present Tense:</summary>
      - Jestem (I am)
      - Jesteś (You are)
      - Jest (He/She/It is)
