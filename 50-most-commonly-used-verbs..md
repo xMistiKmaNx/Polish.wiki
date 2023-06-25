@@ -55,7 +55,10 @@
 
 </details>
 
-3. robić - to do/make
+<details>
+
+<summary>3. robić - to do/make</summary>
+
    - Present Tense:
      - Robię (I do/make)
      - Robisz (You do/make)
@@ -71,16 +74,19 @@
      - Robiliście/Robiłyście (You did/made)
      - Robili/Robiły (They did/made)
    - Future Tense:
-     - Będ
-
-ę robił/robiła (I will do/make)
+     - Będę robił/robiła (I will do/make)
      - Będziesz robił/robiła (You will do/make)
      - Będzie robił/robiła (He/She/It will do/make)
      - Będziemy robili/robiły (We will do/make)
      - Będziecie robili/robiły (You will do/make)
      - Będą robili/robiły (They will do/make)
 
-4. mówić - to speak
+</details>
+
+<details>
+
+<summary>4. mówić - to speak</summary>
+
    - Present Tense:
      - Mówię (I speak)
      - Mówisz (You speak)
@@ -103,7 +109,12 @@
      - Będziecie mówili/mówiły (You will speak)
      - Będą mówili/mówiły (They will speak)
 
-5. iść - to go
+</details>
+
+<details>
+
+<summary>5. iść - to go</summary>
+
    - Present Tense:
      - Idę (I go)
      - Idziesz (You go)
@@ -125,6 +136,10 @@
      - Pójdziemy (We will go)
      - Pójdziecie (You will go)
      - Pójdą (They will go)
+
+</details>
+
+<details>
 
 6. widzieć - to see
    - Present Tense:
