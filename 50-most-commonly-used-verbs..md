@@ -236,4 +236,239 @@
       - Będziecie dawali/dawały (You will give)
       - Będą dawali/dawały (They will give)
 
+1. brać - to take
+   - Present Tense:
+     - Biorę (I take)
+     - Bierzesz (You take)
+     - Bierze (He/She/It takes)
+     - Bierzemy (We take)
+     - Bierzecie (You take)
+     - Biorą (They take)
+   - Past Tense:
+     - Brałem/Brałam (I took)
+     - Brałeś/Brałaś (You took)
+     - Brał/Brała (He/She/It took)
+     - Braliśmy/Brałyśmy (We took)
+     - Braliście/Brałyście (You took)
+     - Brali/Brały (They took)
+   - Future Tense:
+     - Będę brał/brała (I will take)
+     - Będziesz brał/brała (You will take)
+     - Będzie brał/brała (He/She/It will take)
+     - Będziemy brali/brały (We will take)
+     - Będziecie brali/brały (You will take)
+     - Będą brali/brały (They will take)
+
+2. myśleć - to think
+   - Present Tense:
+     - Myślę (I think)
+     - Myślisz (You think)
+     - Myśli (He/She/It thinks)
+     - Myślimy (We think)
+     - Myślicie (You think)
+     - Myślą (They think)
+   - Past Tense:
+     - Myślałem/Myślałam (I thought)
+     - Myślałeś/Myślałaś (You thought)
+     - Myślał/Myślała (He/She/It thought)
+     - Myśleliśmy/Myślałyśmy (We thought)
+     - Myśleliście/Myślałyście (You thought)
+     - Myśleli/Myślały (They thought)
+   - Future Tense:
+     - Będę myślał/myślała (I will think)
+     - Będziesz myślał/myślała (You will think)
+     - Będzie myślał/myślała (He/She/It will think)
+     - Będziemy myśleli/myślały (We will think)
+     - Będziecie myśleli/myślały (You will think)
+     - Będą myśleli/myślały (They will think)
+
+3. czuć - to feel
+   - Present Tense:
+     - Czuję (I feel)
+     - Czujesz (You feel)
+     - Czuje (He/She/It feels)
+     - Czujemy (We feel)
+     - Czujecie (You feel)
+     - Czują (They feel)
+   - Past Tense:
+     - Czułem/Czułam (I felt)
+     - Czułeś/Czułaś (You felt)
+     - Czuł/Czuła (He/She/It felt)
+     - Czuliśmy/Czułyśmy (We felt)
+     - Czuliście/Czułyście (You felt)
+     - Czuli/Czuły (They felt)
+   - Future Tense:
+     - Będę czuł/czuła (I will feel)
+
+
+     - Będziesz czuł/czuła (You will feel)
+     - Będzie czuł/czuła (He/She/It will feel)
+     - Będziemy czuli/czuły (We will feel)
+     - Będziecie czuli/czuły (You will feel)
+     - Będą czuli/czuły (They will feel)
+
+4. zrobić - to do, to make
+   - Present Tense:
+     - Robię (I do/make)
+     - Robisz (You do/make)
+     - Robi (He/She/It does/makes)
+     - Robimy (We do/make)
+     - Robicie (You do/make)
+     - Robią (They do/make)
+   - Past Tense:
+     - Zrobiłem/Zrobiłam (I did/made)
+     - Zrobiłeś/Zrobiłaś (You did/made)
+     - Zrobił/Zrobiła (He/She/It did/made)
+     - Zrobiliśmy/Zrobiłyśmy (We did/made)
+     - Zrobiliście/Zrobiłyście (You did/made)
+     - Zrobili/Zrobiły (They did/made)
+   - Future Tense:
+     - Zrobię (I will do/make)
+     - Zrobisz (You will do/make)
+     - Zrobi (He/She/It will do/make)
+     - Zrobimy (We will do/make)
+     - Zrobicie (You will do/make)
+     - Zrobią (They will do/make)
+
+5. powiedzieć - to say, to tell
+   - Present Tense:
+     - Mówię (I say/tell)
+     - Mówisz (You say/tell)
+     - Mówi (He/She/It says/tells)
+     - Mówimy (We say/tell)
+     - Mówicie (You say/tell)
+     - Mówią (They say/tell)
+   - Past Tense:
+     - Powiedziałem/Powiedziałam (I said/told)
+     - Powiedziałeś/Powiedziałaś (You said/told)
+     - Powiedział/Powiedziała (He/She/It said/told)
+     - Powiedzieliśmy/Powiedziałyśmy (We said/told)
+     - Powiedzieliście/Powiedziałyście (You said/told)
+     - Powiedzieli/Powiedziały (They said/told)
+   - Future Tense:
+     - Powiem (I will say/tell)
+     - Powiesz (You will say/tell)
+     - Powie (He/She/It will say/tell)
+     - Powiemy (We will say/tell)
+     - Powiecie (You will say/tell)
+     - Powiedzą (They will say/tell)
+
+6. pracować - to work
+   - Present Tense:
+     - Pracuję (I work)
+     - Pracujesz (You work)
+     - Pracuje (He/She/It works)
+     - Pracujemy (We work)
+     - Pracujecie (You work)
+     - Pracują (They work)
+   - Past Tense:
+     - Pracowałem/Pracowałam (I worked)
+     - Pracowałeś/Pracowałaś (You worked)
+     - Pracował/Pracowa
+
+ła (He/She/It worked)
+     - Pracowaliśmy/Pracowałyśmy (We worked)
+     - Pracowaliście/Pracowałyście (You worked)
+     - Pracowali/Pracowały (They worked)
+   - Future Tense:
+     - Będę pracował/pracowała (I will work)
+     - Będziesz pracował/pracowała (You will work)
+     - Będzie pracował/pracowała (He/She/It will work)
+     - Będziemy pracowali/pracowały (We will work)
+     - Będziecie pracowali/pracowały (You will work)
+     - Będą pracowali/pracowały (They will work)
+
+7. spotkać - to meet
+   - Present Tense:
+     - Spotykam (I meet)
+     - Spotykasz (You meet)
+     - Spotyka (He/She/It meets)
+     - Spotykamy (We meet)
+     - Spotykacie (You meet)
+     - Spotykają (They meet)
+   - Past Tense:
+     - Spotkałem/Spotkałam (I met)
+     - Spotkałeś/Spotkałaś (You met)
+     - Spotkał/Spotkała (He/She/It met)
+     - Spotkaliśmy/Spotkałyśmy (We met)
+     - Spotkaliście/Spotkałyście (You met)
+     - Spotkali/Spotkały (They met)
+   - Future Tense:
+     - Spotkam (I will meet)
+     - Spotkasz (You will meet)
+     - Spotka (He/She/It will meet)
+     - Spotkamy (We will meet)
+     - Spotkacie (You will meet)
+     - Spotkają (They will meet)
+
+8. wychodzić - to go out, to exit
+   - Present Tense:
+     - Wychodzę (I go out/exit)
+     - Wychodzisz (You go out/exit)
+     - Wychodzi (He/She/It goes out/exits)
+     - Wychodzimy (We go out/exit)
+     - Wychodzicie (You go out/exit)
+     - Wychodzą (They go out/exit)
+   - Past Tense:
+     - Wychodziłem/Wychodziłam (I went out/exited)
+     - Wychodziłeś/Wychodziłaś (You went out/exited)
+     - Wychodził/Wychodziła (He/She/It went out/exited)
+     - Wychodziliśmy/Wychodziłyśmy (We went out/exited)
+     - Wychodziliście/Wychodziłyście (You went out/exited)
+     - Wychodzili/Wychodziły (They went out/exited)
+   - Future Tense:
+     - Będę wychodził/wychodziła (I will go out/exit)
+     - Będziesz wychodził/wychodziła (You will go out/exit)
+     - Będzie wychodził/wychodziła (He/She/It will go out/exit)
+     - Będziemy wychodzili/wychodziły (We will go out/exit)
+     - Będziecie wychodzili/wychodziły (You will go out/exit)
+     - Będą wychodzili/w
+
+ychodziły (They will go out/exit)
+
+9. znać - to know (someone)
+   - Present Tense:
+     - Znam (I know)
+     - Znasz (You know)
+     - Zna (He/She/It knows)
+     - Znamy (We know)
+     - Znacie (You know)
+     - Znają (They know)
+   - Past Tense:
+     - Znałem/Znałam (I knew)
+     - Znałeś/Znałaś (You knew)
+     - Znał/Znała (He/She/It knew)
+     - Znaliśmy/Znałyśmy (We knew)
+     - Znaliście/Znałyście (You knew)
+     - Znali/Znały (They knew)
+   - Future Tense:
+     - Będę znał/znała (I will know)
+     - Będziesz znał/znała (You will know)
+     - Będzie znał/znała (He/She/It will know)
+     - Będziemy znali/znały (We will know)
+     - Będziecie znali/znały (You will know)
+     - Będą znali/znały (They will know)
+
+10. umieć - to know (how to do something), to be able to
+    - Present Tense:
+      - Umiem (I know, I can)
+      - Umiesz (You know, You can)
+      - Umie (He/She/It knows, He/She/It can)
+      - Um wiemy (We know, We can)
+      - Umiecie (You know, You can)
+      - Umieją (They know, They can)
+    - Past Tense:
+      - Umiałem/Umiałam (I knew, I could)
+      - Umiałeś/Umiałaś (You knew, You could)
+      - Umiał/Umiała (He/She/It knew, He/She/It could)
+      - Umialiśmy/Umiałyśmy (We knew, We could)
+      - Umialiście/Umiałyście (You knew, You could)
+      - Umiali/Umiały (They knew, They could)
+    - Future Tense:
+      - Będę umiał/umiała (I will know, I will be able to)
+      - Będziesz umiał/umiała (You will know, You will be able to)
+      - Będzie umiał/umiała (He/She/It will know, He/She/It will be able to)
+      - Będziemy umieli/umiały (We will know, We will be able to)
+      - Będziecie umieli/umiały (You will know, You will be able to)
+      - Będą umieli/umiały (They will know, They will be able to)
 
