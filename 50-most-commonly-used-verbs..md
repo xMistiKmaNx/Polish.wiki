@@ -1,6 +1,6 @@
 
 
-<summary>1. być - to be</summary>
+1. być - to be
    - Present Tense:
      - Jestem (I am)
      - Jesteś (You are)
