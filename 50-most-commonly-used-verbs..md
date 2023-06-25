@@ -335,7 +335,12 @@
      - Będziecie myśleli/myślały (You will think)
      - Będą myśleli/myślały (They will think)
 
-3. czuć - to feel
+</details>
+
+<details>
+
+<summary>13. czuć - to feel</summary>
+
    - Present Tense:
      - Czuję (I feel)
      - Czujesz (You feel)
@@ -359,6 +364,10 @@
      - Będziemy czuli/czuły (We will feel)
      - Będziecie czuli/czuły (You will feel)
      - Będą czuli/czuły (They will feel)
+
+</details>
+
+<details>
 
 4. zrobić - to do, to make
    - Present Tense:
@@ -406,6 +415,10 @@
      - Powiecie (You will say/tell)
      - Powiedzą (They will say/tell)
 
+</details>
+
+<details>
+
 6. pracować - to work
    - Present Tense:
      - Pracuję (I work)
@@ -417,9 +430,7 @@
    - Past Tense:
      - Pracowałem/Pracowałam (I worked)
      - Pracowałeś/Pracowałaś (You worked)
-     - Pracował/Pracowa
-
-ła (He/She/It worked)
+     - Pracował/Pracowała (He/She/It worked)
      - Pracowaliśmy/Pracowałyśmy (We worked)
      - Pracowaliście/Pracowałyście (You worked)
      - Pracowali/Pracowały (They worked)
@@ -430,6 +441,10 @@
      - Będziemy pracowali/pracowały (We will work)
      - Będziecie pracowali/pracowały (You will work)
      - Będą pracowali/pracowały (They will work)
+
+</details>
+
+<details>
 
 7. spotkać - to meet
    - Present Tense:
@@ -454,6 +469,10 @@
      - Spotkacie (You will meet)
      - Spotkają (They will meet)
 
+</details>
+
+<details>
+
 8. wychodzić - to go out, to exit
    - Present Tense:
      - Wychodzę (I go out/exit)
@@ -475,9 +494,11 @@
      - Będzie wychodził/wychodziła (He/She/It will go out/exit)
      - Będziemy wychodzili/wychodziły (We will go out/exit)
      - Będziecie wychodzili/wychodziły (You will go out/exit)
-     - Będą wychodzili/w
+     - Będą wychodzili/wychodziły (They will go out/exit)
 
-ychodziły (They will go out/exit)
+</details>
+
+<details>
 
 9. znać - to know (someone)
    - Present Tense:
@@ -502,6 +523,10 @@ ychodziły (They will go out/exit)
      - Będziecie znali/znały (You will know)
      - Będą znali/znały (They will know)
 
+</details>
+
+<details>
+
 10. umieć - to know (how to do something), to be able to
     - Present Tense:
       - Umiem (I know, I can)
@@ -524,6 +549,10 @@ ychodziły (They will go out/exit)
       - Będziemy umieli/umiały (We will know, We will be able to)
       - Będziecie umieli/umiały (You will know, You will be able to)
       - Będą umieli/umiały (They will know, They will be able to)
+
+</details>
+
+<details>
 
 11. zobaczyć - to see
    - Present Tense:
@@ -548,6 +577,10 @@ ychodziły (They will go out/exit)
      - Zobaczycie (You will see)
      - Zobaczą (They will see)
 
+</details>
+
+<details>
+
 12. uważać - to pay attention, to be careful
     - Present Tense:
       - Uważam (I pay attention, I am careful)
@@ -570,6 +603,10 @@ ychodziły (They will go out/exit)
       - Będziemy uważali/uważały (We will pay attention, We will be careful)
       - Będziecie uważali/uważały (You will pay attention, You will be careful)
       - Będą uważali/uważały (They will pay attention, They will be careful)
+
+</details>
+
+<details>
 
 13. kupić - to buy
     - Present Tense:
@@ -596,6 +633,10 @@ ują (They buy)
       - Kupicie (You will buy)
       - Kupią (They will buy)
 
+</details>
+
+<details>
+
 14. pokazać - to show
     - Present Tense:
       - Pokazuję (I show)
@@ -618,6 +659,10 @@ ują (They buy)
       - Pokażemy (We will show)
       - Pokażecie (You will show)
       - Pokażą (They will show)
+
+</details>
+
+<details>
 
 15. zaczynać - to start, to begin
     - Present Tense:
@@ -644,6 +689,10 @@ ują (They buy)
  begin)
       - Będą zaczynali/zaczynały (They will start, They will begin)
 
+</details>
+
+<details>
+
 16. zamówić - to order
     - Present Tense:
       - Zamawiam (I order)
@@ -666,6 +715,10 @@ ują (They buy)
       - Zamówimy (We will order)
       - Zamówicie (You will order)
       - Zamówią (They will order)
+
+</details>
+
+<details>
 
 17. słyszeć - to hear
     - Present Tense:
@@ -690,6 +743,10 @@ ują (They buy)
       - Usłyszycie (You will hear)
       - Usłyszą (They will hear)
 
+</details>
+
+<details>
+
 18. oglądać - to watch
     - Present Tense:
       - Oglądam (I watch)
@@ -712,6 +769,10 @@ ują (They buy)
       - Obejrzymy (We will watch)
       - Obejrzycie (You will watch)
       - Obejrzą (They will watch)
+
+</details>
+
+<details>
 
 19. pytać - to ask
     - Present Tense:
@@ -736,6 +797,10 @@ ują (They buy)
       - Zapytacie (You will ask)
       - Zapytają (They will ask)
 
+</details>
+
+<details>
+
 20. odpowiadać - to answer
     - Present Tense:
       - Odpowiadam (I answer)
@@ -758,6 +823,10 @@ ują (They buy)
         - Będziemy odpowiadać (We will answer)
         - Będziecie odpowiadać (You will answer)
         - Będą odpowiadać (They will answer)
+
+</details>
+
+<details>
 
 1. wierzyć - to believe
    - Present Tense:
@@ -782,6 +851,10 @@ ują (They buy)
      - Będziecie wierzyć (You will believe)
      - Będą wierzyć (They will believe)
 
+</details>
+
+<details>
+
 2. czytać - to read
    - Present Tense:
      - Czytam (I read)
@@ -805,6 +878,10 @@ ują (They buy)
      - Będziecie czytać (You will read)
      - Będą czytać (They will read)
 
+</details>
+
+<details>
+
 3. pamiętać - to remember
    - Present Tense:
      - Pamiętam (I remember)
@@ -819,9 +896,7 @@ ują (They buy)
      - Pamiętał/Pamiętała (He/She/It remembered)
      - Pamiętaliśmy/Pamiętałyśmy (We remembered)
      - Pamiętaliście/Pamiętałyście (You remembered)
-     - Pamiętali/Pamięta
-
-ły (They remembered)
+     - Pamiętali/Pamiętały (They remembered)
    - Future Tense:
      - Będę pamiętał/Pamiętała (I will remember)
      - Będziesz pamiętał/Pamiętała (You will remember)
@@ -829,6 +904,10 @@ ują (They buy)
      - Będziemy pamiętać (We will remember)
      - Będziecie pamiętać (You will remember)
      - Będą pamiętać (They will remember)
+
+</details>
+
+<details>
 
 4. przyjść - to come
    - Present Tense:
@@ -853,6 +932,10 @@ ują (They buy)
      - Przyjdziecie (You will come)
      - Przyjdą (They will come)
 
+</details>
+
+<details>
+
 5. zrozumieć - to understand
    - Present Tense:
      - Zrozumiem (I understand)
@@ -876,6 +959,10 @@ ują (They buy)
      - Zrozumiecie (You will understand)
      - Zrozumieją (They will understand)
 
+</details>
+
+<details>
+
 6. robić - to do/make
    - Present Tense:
      - Robię (I do/make)
@@ -886,9 +973,7 @@ ują (They buy)
      - Robią (They do/make)
    - Past Tense:
      - Robiłem/Robiłam (I did/made)
-     - Rob
-
-iłeś/Robiłaś (You did/made)
+     - Robiłeś/Robiłaś (You did/made)
      - Robił/Robiła (He/She/It did/made)
      - Robiliśmy/Robiłyśmy (We did/made)
      - Robiliście/Robiłyście (You did/made)
@@ -900,6 +985,10 @@ iłeś/Robiłaś (You did/made)
      - Będziemy robić (We will do/make)
      - Będziecie robić (You will do/make)
      - Będą robić (They will do/make)
+
+</details>
+
+<details>
 
 7. wstać - to get up
    - Present Tense:
@@ -924,6 +1013,10 @@ iłeś/Robiłaś (You did/made)
      - Wstanęcie (You will get up)
      - Wstaną (They will get up)
 
+</details>
+
+<details>
+
 8. wziąć - to take
    - Present Tense:
      - Biorę (I take)
@@ -947,6 +1040,10 @@ iłeś/Robiłaś (You did/made)
      - Weźmiecie (You will take)
      - Wezmą (They will take)
 
+</details>
+
+<details>
+
 9. zjeść - to eat
    - Present Tense:
      - Jem (I eat)
@@ -955,8 +1052,6 @@ iłeś/Robiłaś (You did/made)
      - Jemy (We eat)
      - Jecie (You eat)
      - Jedzą (They eat)
-
-
    - Past Tense:
      - Jadłem/Jadłam (I ate)
      - Jadłeś/Jadłaś (You ate)
@@ -971,6 +1066,10 @@ iłeś/Robiłaś (You did/made)
      - Będziemy jeść (We will eat)
      - Będziecie jeść (You will eat)
      - Będą jedli/Jadły (They will eat)
+
+</details>
+
+<details>
 
 10. pić - to drink
     - Present Tense:
@@ -995,6 +1094,10 @@ iłeś/Robiłaś (You did/made)
       - Będziecie pić (You will drink)
       - Będą pili/Piły (They will drink)
 
+</details>
+
+<details>
+
 1. spać - to sleep
    - Present Tense:
      - Śpię (I sleep)
@@ -1017,6 +1120,10 @@ iłeś/Robiłaś (You did/made)
      - Będziemy spać (We will sleep)
      - Będziecie spać (You will sleep)
      - Będą spali/Spały (They will sleep)
+
+</details>
+
+<details>
 
 2. jeździć - to ride
    - Present Tense:
@@ -1041,6 +1148,10 @@ iłeś/Robiłaś (You did/made)
      - Będziecie jeździć (You will ride)
      - Będą jeździli/Jeździły (They will ride)
 
+</details>
+
+<details>
+
 3. słuchać - to listen
    - Present Tense:
      - Słucham (I listen)
@@ -1051,9 +1162,7 @@ iłeś/Robiłaś (You did/made)
      - Słuchają (They listen)
    - Past Tense:
      - Słuchałem/Słuchałam (I listened)
-     - Słucha
-
-łeś/Słuchałaś (You listened)
+     - Słuchałeś/Słuchałaś (You listened)
      - Słuchał/Słuchała (He/She/It listened)
      - Słuchaliśmy/Słuchałyśmy (We listened)
      - Słuchaliście/Słuchałyście (You listened)
@@ -1065,6 +1174,10 @@ iłeś/Robiłaś (You did/made)
      - Będziemy słuchać (We will listen)
      - Będziecie słuchać (You will listen)
      - Będą słuchali/Słuchały (They will listen)
+
+</details>
+
+<details>
 
 4. szukać - to search
    - Present Tense:
@@ -1089,6 +1202,10 @@ iłeś/Robiłaś (You did/made)
      - Będziecie szukać (You will search)
      - Będą szukali/Szukały (They will search)
 
+</details>
+
+<details>
+
 5. brać - to take
    - Present Tense:
      - Biorę (I take)
@@ -1112,15 +1229,17 @@ iłeś/Robiłaś (You did/made)
      - Będziecie brać (You will take)
      - Będą brali/Brały (They will take)
 
+</details>
+
+<details>
+
 6. patrzeć - to look
    - Present Tense:
      - Patrzę (I look)
      - Patrzysz (You look)
      - Patrzy (He/She/It looks)
      - Patrzymy (We look)
-     - Pat
-
-rzycie (You look)
+     - Patrzycie (You look)
      - Patrzą (They look)
    - Past Tense:
      - Patrzyłem/Patrzyłam (I looked)
@@ -1136,6 +1255,10 @@ rzycie (You look)
      - Będziemy patrzeć (We will look)
      - Będziecie patrzeć (You will look)
      - Będą patrzyli/Patrzyły (They will look)
+
+</details>
+
+<details>
 
 7. czekać - to wait
    - Present Tense:
@@ -1160,6 +1283,10 @@ rzycie (You look)
      - Będziecie czekać (You will wait)
      - Będą czekali/Czekały (They will wait)
 
+</details>
+
+<details>
+
 8. odpoczywać - to rest
    - Present Tense:
      - Odpoczywam (I rest)
@@ -1178,12 +1305,14 @@ rzycie (You look)
    - Future Tense:
      - Będę odpoczywał/Odpoczywała (I will rest)
      - Będziesz odpoczywał/Odpoczywała (You will rest)
-     - Będzie odp
-
-oczywał/Odpoczywała (He/She/It will rest)
+     - Będzie odpoczywał/Odpoczywała (He/She/It will rest)
      - Będziemy odpoczywać (We will rest)
      - Będziecie odpoczywać (You will rest)
      - Będą odpoczywali/Odpoczywały (They will rest)
+
+</details>
+
+<details>
 
 9. pisać - to write
    - Present Tense:
