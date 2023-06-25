@@ -25,9 +25,8 @@
      - Będziecie (You will be)
      - Będą (They will be)
 
-</details>
+<summary>2. mieć - to have</summary>
 
-2. mieć - to have
    - Present Tense:
      - Mam (I have)
      - Masz (You have)
@@ -1158,3 +1157,6 @@ oczywał/Odpoczywała (He/She/It will rest)
      - Będziemy pisać (We will write)
      - Będziecie pisać (You will write)
      - Będą pisali/Pisały (They will write)
+
+</details>
+
