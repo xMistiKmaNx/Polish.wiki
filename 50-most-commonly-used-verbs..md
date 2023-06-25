@@ -141,7 +141,8 @@
 
 <details>
 
-6. widzieć - to see
+<summary>6. widzieć - to see</summary>
+
    - Present Tense:
      - Widzę (I see)
      - Widzisz (You see)
@@ -153,9 +154,7 @@
      - Widziałem/Widziałam (I saw)
      - Widziałeś/Widziałaś (You saw)
      - Widział/Widziała (He/She/It saw)
-     - Widzieliśmy/Widziały
-
-śmy (We saw)
+     - Widzieliśmy/Widziałyśmy (We saw)
      - Widzieliście/Widziałyście (You saw)
      - Widzieli/Widziały (They saw)
    - Future Tense:
@@ -166,7 +165,12 @@
      - Zobaczycie (You will see)
      - Zobaczą (They will see)
 
-7. wiedzieć - to know
+</details>
+
+<details>
+
+<summary>7. wiedzieć - to know</summary>
+
    - Present Tense:
      - Wiem (I know)
      - Wiesz (You know)
@@ -189,7 +193,12 @@
      - Będziecie wiedzieli/wiedziały (You will know)
      - Będą wiedzieli/wiedziały (They will know)
 
-8. chcieć - to want
+</details>
+
+<details>
+
+<summary>8. chcieć - to want</summary>
+
    - Present Tense:
      - Chcę (I want)
      - Chcesz (You want)
@@ -212,7 +221,12 @@
      - Będziecie chcieli/chciały (You will want)
      - Będą chcieli/chciały (They will want)
 
-9. lubić - to like
+</details>
+
+<details>
+
+<summary>9. lubić - to like</summary>
+
    - Present Tense:
      - Lubię (I like)
      - Lubisz (You like)
@@ -237,7 +251,12 @@
      - Będziecie lubili/lubiły (You will like)
      - Będą lubili/lubiły (They will like)
 
-10. dawać - to give
+</details>
+
+<details>
+
+<summary>10. dawać - to give</summary>
+
     - Present Tense:
       - Daję (I give)
       - Dajesz (You give)
@@ -260,7 +279,12 @@
       - Będziecie dawali/dawały (You will give)
       - Będą dawali/dawały (They will give)
 
-1. brać - to take
+</details>
+
+<details>
+
+<summary>11. brać - to take</summary>
+
    - Present Tense:
      - Biorę (I take)
      - Bierzesz (You take)
@@ -283,7 +307,12 @@
      - Będziecie brali/brały (You will take)
      - Będą brali/brały (They will take)
 
-2. myśleć - to think
+</details>
+
+<details>
+
+<summary>12. myśleć - to think</summary>
+
    - Present Tense:
      - Myślę (I think)
      - Myślisz (You think)
