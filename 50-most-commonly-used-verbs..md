@@ -472,3 +472,235 @@ ychodziły (They will go out/exit)
       - Będziecie umieli/umiały (You will know, You will be able to)
       - Będą umieli/umiały (They will know, They will be able to)
 
+11. zobaczyć - to see
+   - Present Tense:
+     - Widzę (I see)
+     - Widzisz (You see)
+     - Widzi (He/She/It sees)
+     - Widzimy (We see)
+     - Widzicie (You see)
+     - Widzą (They see)
+   - Past Tense:
+     - Zobaczyłem/Zobaczyłam (I saw)
+     - Zobaczyłeś/Zobaczyłaś (You saw)
+     - Zobaczył/Zobaczyła (He/She/It saw)
+     - Zobaczyliśmy/Zobaczyłyśmy (We saw)
+     - Zobaczyliście/Zobaczyłyście (You saw)
+     - Zobaczyli/Zobaczyły (They saw)
+   - Future Tense:
+     - Zobaczę (I will see)
+     - Zobaczysz (You will see)
+     - Zobaczy (He/She/It will see)
+     - Zobaczymy (We will see)
+     - Zobaczycie (You will see)
+     - Zobaczą (They will see)
+
+12. uważać - to pay attention, to be careful
+    - Present Tense:
+      - Uważam (I pay attention, I am careful)
+      - Uważasz (You pay attention, You are careful)
+      - Uważa (He/She/It pays attention, He/She/It is careful)
+      - Uważamy (We pay attention, We are careful)
+      - Uważacie (You pay attention, You are careful)
+      - Uważają (They pay attention, They are careful)
+    - Past Tense:
+      - Uważałem/Uważałam (I paid attention, I was careful)
+      - Uważałeś/Uważałaś (You paid attention, You were careful)
+      - Uważał/Uważała (He/She/It paid attention, He/She/It was careful)
+      - Uważaliśmy/Uważałyśmy (We paid attention, We were careful)
+      - Uważaliście/Uważałyście (You paid attention, You were careful)
+      - Uważali/Uważały (They paid attention, They were careful)
+    - Future Tense:
+      - Będę uważał/uważała (I will pay attention, I will be careful)
+      - Będziesz uważał/uważała (You will pay attention, You will be careful)
+      - Będzie uważał/uważała (He/She/It will pay attention, He/She/It will be careful)
+      - Będziemy uważali/uważały (We will pay attention, We will be careful)
+      - Będziecie uważali/uważały (You will pay attention, You will be careful)
+      - Będą uważali/uważały (They will pay attention, They will be careful)
+
+13. kupić - to buy
+    - Present Tense:
+      - Kupuję (I buy)
+      - Kupujesz (You buy)
+      - Kupuje (He/She/It buys)
+      - Kupujemy (We buy)
+      - Kupujecie (You buy)
+      - Kup
+
+ują (They buy)
+    - Past Tense:
+      - Kupiłem/Kupiłam (I bought)
+      - Kupiłeś/Kupiłaś (You bought)
+      - Kupił/Kupiła (He/She/It bought)
+      - Kupiliśmy/Kupiłyśmy (We bought)
+      - Kupiliście/Kupiłyście (You bought)
+      - Kupili/Kupiły (They bought)
+    - Future Tense:
+      - Kupię (I will buy)
+      - Kupisz (You will buy)
+      - Kupi (He/She/It will buy)
+      - Kupimy (We will buy)
+      - Kupicie (You will buy)
+      - Kupią (They will buy)
+
+14. pokazać - to show
+    - Present Tense:
+      - Pokazuję (I show)
+      - Pokazujesz (You show)
+      - Pokazuje (He/She/It shows)
+      - Pokazujemy (We show)
+      - Pokazujecie (You show)
+      - Pokazują (They show)
+    - Past Tense:
+      - Pokazałem/Pokazałam (I showed)
+      - Pokazałeś/Pokazałaś (You showed)
+      - Pokazał/Pokazała (He/She/It showed)
+      - Pokazaliśmy/Pokazałyśmy (We showed)
+      - Pokazaliście/Pokazałyście (You showed)
+      - Pokazali/Pokazały (They showed)
+    - Future Tense:
+      - Pokażę (I will show)
+      - Pokaże (You will show)
+      - Pokaże (He/She/It will show)
+      - Pokażemy (We will show)
+      - Pokażecie (You will show)
+      - Pokażą (They will show)
+
+15. zaczynać - to start, to begin
+    - Present Tense:
+      - Zaczynam (I start, I begin)
+      - Zaczynasz (You start, You begin)
+      - Zaczyna (He/She/It starts, He/She/It begins)
+      - Zaczynamy (We start, We begin)
+      - Zaczynacie (You start, You begin)
+      - Zaczynają (They start, They begin)
+    - Past Tense:
+      - Zaczynałem/Zaczynałam (I started, I began)
+      - Zaczynałeś/Zaczynałaś (You started, You began)
+      - Zaczynał/Zaczynała (He/She/It started, He/She/It began)
+      - Zaczynaliśmy/Zaczynałyśmy (We started, We began)
+      - Zaczynaliście/Zaczynałyście (You started, You began)
+      - Zaczynali/Zaczynały (They started, They began)
+    - Future Tense:
+      - Będę zaczynał/zaczynała (I will start, I will begin)
+      - Będziesz zaczynał/zaczynała (You will start, You will begin)
+      - Będzie zaczynał/zaczynała (He/She/It will start, He/She/It will begin)
+      - Będziemy zaczynali/zaczynały (We will start, We will begin)
+      - Będziecie zaczynali/zaczynały (You will start, You will
+
+ begin)
+      - Będą zaczynali/zaczynały (They will start, They will begin)
+
+16. zamówić - to order
+    - Present Tense:
+      - Zamawiam (I order)
+      - Zamawiasz (You order)
+      - Zamawia (He/She/It orders)
+      - Zamawiamy (We order)
+      - Zamawiacie (You order)
+      - Zamawiają (They order)
+    - Past Tense:
+      - Zamówiłem/Zamówiłam (I ordered)
+      - Zamówiłeś/Zamówiłaś (You ordered)
+      - Zamówił/Zamówiła (He/She/It ordered)
+      - Zamówiliśmy/Zamówiłyśmy (We ordered)
+      - Zamówiliście/Zamówiłyście (You ordered)
+      - Zamówili/Zamówiły (They ordered)
+    - Future Tense:
+      - Zamówię (I will order)
+      - Zamówisz (You will order)
+      - Zamówi (He/She/It will order)
+      - Zamówimy (We will order)
+      - Zamówicie (You will order)
+      - Zamówią (They will order)
+
+17. słyszeć - to hear
+    - Present Tense:
+      - Słyszę (I hear)
+      - Słyszysz (You hear)
+      - Słyszy (He/She/It hears)
+      - Słyszymy (We hear)
+      - Słyszycie (You hear)
+      - Słyszą (They hear)
+    - Past Tense:
+      - Słyszałem/Słyszałam (I heard)
+      - Słyszałeś/Słyszałaś (You heard)
+      - Słyszał/Słyszała (He/She/It heard)
+      - Słyszeliśmy/Słyszałyśmy (We heard)
+      - Słyszeliście/Słyszałyście (You heard)
+      - Słyszeli/Słyszały (They heard)
+    - Future Tense:
+      - Usłyszę (I will hear)
+      - Usłyszysz (You will hear)
+      - Usłyszy (He/She/It will hear)
+      - Usłyszymy (We will hear)
+      - Usłyszycie (You will hear)
+      - Usłyszą (They will hear)
+
+18. oglądać - to watch
+    - Present Tense:
+      - Oglądam (I watch)
+      - Oglądasz (You watch)
+      - Ogląda (He/She/It watches)
+      - Oglądamy (We watch)
+      - Oglądacie (You watch)
+      - Oglądają (They watch)
+    - Past Tense:
+      - Oglądałem/Oglądałam (I watched)
+      - Oglądałeś/Oglądałaś (You watched)
+      - Oglądał/Oglądała (He/She/It watched)
+      - Oglądaliśmy/Oglądałyśmy (We watched)
+      - Oglądaliście/Oglądałyście (You watched)
+      - Oglądali/Oglądały (They watched)
+    - Future Tense:
+      - Obejrzę (I will watch)
+      - Obejrzysz (You will watch)
+      - Obejrzy (He/She/It will watch)
+      - Obejrzymy (We will watch)
+      - Obejrzycie (You will watch)
+      - Obejrzą (They will watch)
+
+19. pytać - to ask
+    - Present Tense:
+      - Pytam (I ask)
+      - Pytasz (You ask)
+      - Pyta (He/She/It asks)
+      - Pytamy (We ask)
+      - Pytacie (You ask)
+      - Pytają (They ask)
+    - Past Tense:
+      - Pytałem/Pytałam (I asked)
+      - Pytałeś/Pytałaś (You asked)
+      - Pytał/Pytała (He/She/It asked)
+      - Pytaliśmy/Pytałyśmy (We asked)
+      - Pytaliście/Pytałyście (You asked)
+      - Pytali/Pytały (They asked)
+    - Future Tense:
+      - Zapytam (I will ask)
+      - Zapytasz (You will ask)
+      - Zapyta (He/She/It will ask)
+      - Zapytamy (We will ask)
+      - Zapytacie (You will ask)
+      - Zapytają (They will ask)
+
+20. odpowiadać - to answer
+    - Present Tense:
+      - Odpowiadam (I answer)
+      - Odpowiadasz (You answer)
+      - Odpowiada (He/She/It answers)
+      - Odpowiadamy (We answer)
+      - Odpowiadać
+    - Past Tense:
+        Odpowiadałem/Odpowiadałam (I answered)
+        Odpowiadałeś/Odpowiadałaś (You answered)
+        Odpowiadał/Odpowiadała (He/She/It answered)
+        Odpowiadaliśmy/Odpowiadałyśmy (We answered)
+        Odpowiadaliście/Odpowiadałyście (You answered)
+        Odpowiadali/Odpowiadały (They answered)
+    - Future Tense:
+        - Będę odpowiadał/Odpowiadała (I will answer)
+        - Będziesz odpowiadał/Odpowiadała (You will answer)
+        - Będzie odpowiadał/Odpowiadała (He/She/It will answer)
+        - Będziemy odpowiadać (We will answer)
+        - Będziecie odpowiadać (You will answer)
+        - Będą odpowiadać (They will answer)
