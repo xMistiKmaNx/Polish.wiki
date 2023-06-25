@@ -25,6 +25,10 @@
      - Będziecie (You will be)
      - Będą (They will be)
 
+</details>
+
+<details>
+
 <summary>2. mieć - to have</summary>
 
    - Present Tense:
@@ -48,6 +52,8 @@
      - Będziemy mieli/miały (We will have)
      - Będziecie mieli/miały (You will have)
      - Będą mieli/miały (They will have)
+
+</details>
 
 3. robić - to do/make
    - Present Tense:
@@ -1158,5 +1164,4 @@ oczywał/Odpoczywała (He/She/It will rest)
      - Będziecie pisać (You will write)
      - Będą pisali/Pisały (They will write)
 
-</details>
 
