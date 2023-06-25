@@ -392,6 +392,10 @@
      - Zrobicie (You will do/make)
      - Zrobią (They will do/make)
 
+</details>
+
+<details>
+
 5. powiedzieć - to say, to tell
    - Present Tense:
      - Mówię (I say/tell)
