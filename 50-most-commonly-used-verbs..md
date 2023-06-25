@@ -941,3 +941,216 @@ iłeś/Robiłaś (You did/made)
       - Będziemy pić (We will drink)
       - Będziecie pić (You will drink)
       - Będą pili/Piły (They will drink)
+
+1. spać - to sleep
+   - Present Tense:
+     - Śpię (I sleep)
+     - Śpisz (You sleep)
+     - Śpi (He/She/It sleeps)
+     - Śpimy (We sleep)
+     - Śpicie (You sleep)
+     - Śpią (They sleep)
+   - Past Tense:
+     - Spałem/Spałam (I slept)
+     - Spałeś/Spałaś (You slept)
+     - Spał/Spała (He/She/It slept)
+     - Spaliśmy/Spałyśmy (We slept)
+     - Spaliście/Spałyście (You slept)
+     - Spali/Spały (They slept)
+   - Future Tense:
+     - Będę spał/Spała (I will sleep)
+     - Będziesz spał/Spała (You will sleep)
+     - Będzie spał/Spała (He/She/It will sleep)
+     - Będziemy spać (We will sleep)
+     - Będziecie spać (You will sleep)
+     - Będą spali/Spały (They will sleep)
+
+2. jeździć - to ride
+   - Present Tense:
+     - Jeżdżę (I ride)
+     - Jeździsz (You ride)
+     - Jeździ (He/She/It rides)
+     - Jeździmy (We ride)
+     - Jeździcie (You ride)
+     - Jeżdżą (They ride)
+   - Past Tense:
+     - Jeździłem/Jeździłam (I rode)
+     - Jeździłeś/Jeździłaś (You rode)
+     - Jeździł/Jeździła (He/She/It rode)
+     - Jeździliśmy/Jeździłyśmy (We rode)
+     - Jeździliście/Jeździłyście (You rode)
+     - Jeździli/Jeździły (They rode)
+   - Future Tense:
+     - Będę jeździł/Jeździła (I will ride)
+     - Będziesz jeździł/Jeździła (You will ride)
+     - Będzie jeździł/Jeździła (He/She/It will ride)
+     - Będziemy jeździć (We will ride)
+     - Będziecie jeździć (You will ride)
+     - Będą jeździli/Jeździły (They will ride)
+
+3. słuchać - to listen
+   - Present Tense:
+     - Słucham (I listen)
+     - Słuchasz (You listen)
+     - Słucha (He/She/It listens)
+     - Słuchamy (We listen)
+     - Słuchacie (You listen)
+     - Słuchają (They listen)
+   - Past Tense:
+     - Słuchałem/Słuchałam (I listened)
+     - Słucha
+
+łeś/Słuchałaś (You listened)
+     - Słuchał/Słuchała (He/She/It listened)
+     - Słuchaliśmy/Słuchałyśmy (We listened)
+     - Słuchaliście/Słuchałyście (You listened)
+     - Słuchali/Słuchały (They listened)
+   - Future Tense:
+     - Będę słuchał/Słuchała (I will listen)
+     - Będziesz słuchał/Słuchała (You will listen)
+     - Będzie słuchał/Słuchała (He/She/It will listen)
+     - Będziemy słuchać (We will listen)
+     - Będziecie słuchać (You will listen)
+     - Będą słuchali/Słuchały (They will listen)
+
+4. szukać - to search
+   - Present Tense:
+     - Szukam (I search)
+     - Szukasz (You search)
+     - Szuka (He/She/It searches)
+     - Szukamy (We search)
+     - Szukacie (You search)
+     - Szukają (They search)
+   - Past Tense:
+     - Szukałem/Szukałam (I searched)
+     - Szukałeś/Szukałaś (You searched)
+     - Szukał/Szukała (He/She/It searched)
+     - Szukaliśmy/Szukałyśmy (We searched)
+     - Szukaliście/Szukałyście (You searched)
+     - Szukali/Szukały (They searched)
+   - Future Tense:
+     - Będę szukał/Szukała (I will search)
+     - Będziesz szukał/Szukała (You will search)
+     - Będzie szukał/Szukała (He/She/It will search)
+     - Będziemy szukać (We will search)
+     - Będziecie szukać (You will search)
+     - Będą szukali/Szukały (They will search)
+
+5. brać - to take
+   - Present Tense:
+     - Biorę (I take)
+     - Bierzesz (You take)
+     - Bierze (He/She/It takes)
+     - Bierzemy (We take)
+     - Bierzecie (You take)
+     - Biorą (They take)
+   - Past Tense:
+     - Brałem/Brałam (I took)
+     - Brałeś/Brałaś (You took)
+     - Brał/Brała (He/She/It took)
+     - Braliśmy/Brałyśmy (We took)
+     - Braliście/Brałyście (You took)
+     - Brali/Brały (They took)
+   - Future Tense:
+     - Będę brał/Brała (I will take)
+     - Będziesz brał/Brała (You will take)
+     - Będzie brał/Brała (He/She/It will take)
+     - Będziemy brać (We will take)
+     - Będziecie brać (You will take)
+     - Będą brali/Brały (They will take)
+
+6. patrzeć - to look
+   - Present Tense:
+     - Patrzę (I look)
+     - Patrzysz (You look)
+     - Patrzy (He/She/It looks)
+     - Patrzymy (We look)
+     - Pat
+
+rzycie (You look)
+     - Patrzą (They look)
+   - Past Tense:
+     - Patrzyłem/Patrzyłam (I looked)
+     - Patrzyłeś/Patrzyłaś (You looked)
+     - Patrzył/Patrzyła (He/She/It looked)
+     - Patrzyliśmy/Patrzyłyśmy (We looked)
+     - Patrzyliście/Patrzyłyście (You looked)
+     - Patrzyli/Patrzyły (They looked)
+   - Future Tense:
+     - Będę patrzył/Patrzyła (I will look)
+     - Będziesz patrzył/Patrzyła (You will look)
+     - Będzie patrzył/Patrzyła (He/She/It will look)
+     - Będziemy patrzeć (We will look)
+     - Będziecie patrzeć (You will look)
+     - Będą patrzyli/Patrzyły (They will look)
+
+7. czekać - to wait
+   - Present Tense:
+     - Czekam (I wait)
+     - Czekasz (You wait)
+     - Czeka (He/She/It waits)
+     - Czekamy (We wait)
+     - Czekacie (You wait)
+     - Czekają (They wait)
+   - Past Tense:
+     - Czekałem/Czekałam (I waited)
+     - Czekałeś/Czekałaś (You waited)
+     - Czekał/Czekała (He/She/It waited)
+     - Czekaliśmy/Czekałyśmy (We waited)
+     - Czekaliście/Czekałyście (You waited)
+     - Czekali/Czekały (They waited)
+   - Future Tense:
+     - Będę czekał/Czekała (I will wait)
+     - Będziesz czekał/Czekała (You will wait)
+     - Będzie czekał/Czekała (He/She/It will wait)
+     - Będziemy czekać (We will wait)
+     - Będziecie czekać (You will wait)
+     - Będą czekali/Czekały (They will wait)
+
+8. odpoczywać - to rest
+   - Present Tense:
+     - Odpoczywam (I rest)
+     - Odpoczywasz (You rest)
+     - Odpoczywa (He/She/It rests)
+     - Odpoczywamy (We rest)
+     - Odpoczywacie (You rest)
+     - Odpoczywają (They rest)
+   - Past Tense:
+     - Odpoczywałem/Odpoczywałam (I rested)
+     - Odpoczywałeś/Odpoczywałaś (You rested)
+     - Odpoczywał/Odpoczywała (He/She/It rested)
+     - Odpoczywaliśmy/Odpoczywałyśmy (We rested)
+     - Odpoczywaliście/Odpoczywałyście (You rested)
+     - Odpoczywali/Odpoczywały (They rested)
+   - Future Tense:
+     - Będę odpoczywał/Odpoczywała (I will rest)
+     - Będziesz odpoczywał/Odpoczywała (You will rest)
+     - Będzie odp
+
+oczywał/Odpoczywała (He/She/It will rest)
+     - Będziemy odpoczywać (We will rest)
+     - Będziecie odpoczywać (You will rest)
+     - Będą odpoczywali/Odpoczywały (They will rest)
+
+9. pisać - to write
+   - Present Tense:
+     - Piszę (I write)
+     - Piszesz (You write)
+     - Pisze (He/She/It writes)
+     - Piszemy (We write)
+     - Piszęcie (You write)
+     - Piszą (They write)
+   - Past Tense:
+     - Pisałem/Pisałam (I wrote)
+     - Pisałeś/Pisałaś (You wrote)
+     - Pisał/Pisała (He/She/It wrote)
+     - Pisaliśmy/Pisałyśmy (We wrote)
+     - Pisaliście/Pisałyście (You wrote)
+     - Pisali/Pisały (They wrote)
+   - Future Tense:
+     - Będę pisał/Pisała (I will write)
+     - Będziesz pisał/Pisała (You will write)
+     - Będzie pisał/Pisała (He/She/It will write)
+     - Będziemy pisać (We will write)
+     - Będziecie pisać (You will write)
+     - Będą pisali/Pisały (They will write)
