@@ -236,9 +236,7 @@
      - Lubią (They like)
    - Past Tense:
      - Lubiłem/Lubiłam (I liked)
-     - Lubiłeś/Lubiła
-
-ś (You liked)
+     - Lubiłeś/Lubiłaś (You liked)
      - Lubił/Lubiła (He/She/It liked)
      - Lubiliśmy/Lubiłyśmy (We liked)
      - Lubiliście/Lubiłyście (You liked)
@@ -396,7 +394,8 @@
 
 <details>
 
-5. powiedzieć - to say, to tell
+<summary>5. powiedzieć - to say, to tell</summary>
+
    - Present Tense:
      - Mówię (I say/tell)
      - Mówisz (You say/tell)
@@ -423,7 +422,8 @@
 
 <details>
 
-6. pracować - to work
+<summary>6. pracować - to work</summary>
+
    - Present Tense:
      - Pracuję (I work)
      - Pracujesz (You work)
@@ -450,7 +450,8 @@
 
 <details>
 
-7. spotkać - to meet
+<summary>7. spotkać - to meet</summary>
+
    - Present Tense:
      - Spotykam (I meet)
      - Spotykasz (You meet)
