@@ -1,4 +1,6 @@
-1. być - to be
+<details>
+
+<summary>1. być - to be</summary>
    - Present Tense:
      - Jestem (I am)
      - Jesteś (You are)
@@ -20,6 +22,8 @@
      - Będziemy (We will be)
      - Będziecie (You will be)
      - Będą (They will be)
+
+</summary>
 
 2. mieć - to have
    - Present Tense:
