@@ -23,7 +23,7 @@
      - Będziecie (You will be)
      - Będą (They will be)
 
-</summary>
+</details>
 
 2. mieć - to have
    - Present Tense:
