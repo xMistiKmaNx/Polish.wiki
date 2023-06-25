@@ -62,35 +62,37 @@
      - Robiliście/Robiłyście (You did/made)
      - Robili/Robiły (They did/made)
    - Future Tense:
-     - Będę robił/robiła (I will do/make)
+     - Będ
+
+ę robił/robiła (I will do/make)
      - Będziesz robił/robiła (You will do/make)
      - Będzie robił/robiła (He/She/It will do/make)
      - Będziemy robili/robiły (We will do/make)
      - Będziecie robili/robiły (You will do/make)
      - Będą robili/robiły (They will do/make)
 
-4. mieć - to have
+4. mówić - to speak
    - Present Tense:
-     - Mam (I have)
-     - Masz (You have)
-     - Ma (He/She/It has)
-     - Mamy (We have)
-     - Macie (You have)
-     - Mają (They have)
+     - Mówię (I speak)
+     - Mówisz (You speak)
+     - Mówi (He/She/It speaks)
+     - Mówimy (We speak)
+     - Mówicie (You speak)
+     - Mówią (They speak)
    - Past Tense:
-     - Miałem/Miałam (I had)
-     - Miałeś/Miałaś (You had)
-     - Miał/Miała (He/She/It had)
-     - Mieliśmy/Miałyśmy (We had)
-     - Mieliście/Miałyście (You had)
-     - Mieli/Miały (They had)
+     - Mówiłem/Mówiłam (I spoke)
+     - Mówiłeś/Mówiłaś (You spoke)
+     - Mówił/Mówiła (He/She/It spoke)
+     - Mówiliśmy/Mówiłyśmy (We spoke)
+     - Mówiliście/Mówiłyście (You spoke)
+     - Mówili/Mówiły (They spoke)
    - Future Tense:
-     - Będę miał/miała (I will have)
-     - Będziesz miał/miała (You will have)
-     - Będzie miał/miała (He/She/It will have)
-     - Będziemy mieli/miały (We will have)
-     - Będziecie mieli/miały (You will have)
-     - Będą mieli/miały (They will have)
+     - Będę mówił/mówiła (I will speak)
+     - Będziesz mówił/mówiła (You will speak)
+     - Będzie mówił/mówiła (He/She/It will speak)
+     - Będziemy mówili/mówiły (We will speak)
+     - Będziecie mówili/mówiły (You will speak)
+     - Będą mówili/mówiły (They will speak)
 
 5. iść - to go
    - Present Tense:
@@ -115,30 +117,7 @@
      - Pójdziecie (You will go)
      - Pójdą (They will go)
 
-6. mówić - to speak
-   - Present Tense:
-     - Mówię (I speak)
-     - Mówisz (You speak)
-     - Mówi (He/She/It speaks)
-     - Mówimy (We speak)
-     - Mówicie (You speak)
-     - Mówią (They speak)
-   - Past Tense:
-     - Mówiłem/Mówiłam (I spoke)
-     - Mówiłeś/Mówiłaś (You spoke)
-     - Mówił/Mówiła (He/She/It spoke)
-     - Mówiliśmy/Mówiłyśmy (We spoke)
-     - Mówiliście/Mówiłyście (You spoke)
-     - Mówili/Mówiły (They spoke)
-   - Future Tense:
-     - Będę mówił/mówiła (I will speak)
-     - Będziesz mówił/mówiła (You will speak)
-     - Będzie mówił/mówiła (He/She/It will speak)
-     - Będziemy mówili/mówiły (We will speak)
-     - Będziecie mówili/mówiły (You will speak)
-     - Będą mówili/mówiły (They will speak)
-
-7. widzieć - to see
+6. widzieć - to see
    - Present Tense:
      - Widzę (I see)
      - Widzisz (You see)
@@ -150,16 +129,41 @@
      - Widziałem/Widziałam (I saw)
      - Widziałeś/Widziałaś (You saw)
      - Widział/Widziała (He/She/It saw)
-     - Widzieliśmy/Widziałyśmy (We saw)
+     - Widzieliśmy/Widziały
+
+śmy (We saw)
      - Widzieliście/Widziałyście (You saw)
      - Widzieli/Widziały (They saw)
    - Future Tense:
-     - Będę widział/widziała (I will see)
-     - Będziesz widział/widziała (You will see)
-     - Będzie widział/widziała (He/She/It will see)
-     - Będziemy widzieli/widziały (We will see)
-     - Będziecie widzieli/widziały (You will see)
-     - Będą widzieli/widziały (They will see)
+     - Zobaczę (I will see)
+     - Zobaczysz (You will see)
+     - Zobaczy (He/She/It will see)
+     - Zobaczymy (We will see)
+     - Zobaczycie (You will see)
+     - Zobaczą (They will see)
+
+7. wiedzieć - to know
+   - Present Tense:
+     - Wiem (I know)
+     - Wiesz (You know)
+     - Wie (He/She/It knows)
+     - Wiemy (We know)
+     - Wiecie (You know)
+     - Wiedzą (They know)
+   - Past Tense:
+     - Wiedziałem/Wiedziałam (I knew)
+     - Wiedziałeś/Wiedziałaś (You knew)
+     - Wiedział/Wiedziała (He/She/It knew)
+     - Wiedzieliśmy/Wiedziałyśmy (We knew)
+     - Wiedzieliście/Wiedziałyście (You knew)
+     - Wiedzieli/Wiedziały (They knew)
+   - Future Tense:
+     - Będę wiedział/wiedziała (I will know)
+     - Będziesz wiedział/wiedziała (You will know)
+     - Będzie wiedział/wiedziała (He/She/It will know)
+     - Będziemy wiedzieli/wiedziały (We will know)
+     - Będziecie wiedzieli/wiedziały (You will know)
+     - Będą wiedzieli/wiedziały (They will know)
 
 8. chcieć - to want
    - Present Tense:
@@ -194,7 +198,9 @@
      - Lubią (They like)
    - Past Tense:
      - Lubiłem/Lubiłam (I liked)
-     - Lubiłeś/Lubiłaś (You liked)
+     - Lubiłeś/Lubiła
+
+ś (You liked)
      - Lubił/Lubiła (He/She/It liked)
      - Lubiliśmy/Lubiłyśmy (We liked)
      - Lubiliście/Lubiłyście (You liked)
@@ -207,25 +213,27 @@
      - Będziecie lubili/lubiły (You will like)
      - Będą lubili/lubiły (They will like)
 
-10. wiedzieć - to know
+10. dawać - to give
     - Present Tense:
-      - Wiem (I know)
-      - Wiesz (You know)
-      - Wie (He/She/It knows)
-      - Wiemy (We know)
-      - Wiecie (You know)
-      - Wiedzą (They know)
+      - Daję (I give)
+      - Dajesz (You give)
+      - Daje (He/She/It gives)
+      - Dajemy (We give)
+      - Dajecie (You give)
+      - Dają (They give)
     - Past Tense:
-      - Wiedziałem/Wiedziałam (I knew)
-      - Wiedziałeś/Wiedziałaś (You knew)
-      - Wiedział/Wiedziała (He/She/It knew)
-      - Wiedzieliśmy/Wiedziałyśmy (We knew)
-      - Wiedzieliście/Wiedziałyście (You knew)
-      - Wiedzieli/Wiedziały (They knew)
+      - Dawałem/Dawałam (I gave)
+      - Dawałeś/Dawałaś (You gave)
+      - Dawał/Dawała (He/She/It gave)
+      - Dawaliśmy/Dawałyśmy (We gave)
+      - Dawaliście/Dawałyście (You gave)
+      - Dawali/Dawały (They gave)
     - Future Tense:
-      - Będę wiedział/wiedziała (I will know)
-      - Będziesz wiedział/wiedziała (You will know)
-      - Będzie wiedział/wiedziała (He/She/It will know)
-      - Będziemy wiedzieli/wiedziały (We will know)
-      - Będziecie wiedzieli/wiedziały (You will know)
-      - Będą wiedzieli/wiedziały (They will know)
+      - Będę dawał/dawała (I will give)
+      - Będziesz dawał/dawała (You will give)
+      - Będzie dawał/dawała (He/She/It will give)
+      - Będziemy dawali/dawały (We will give)
+      - Będziecie dawali/dawały (You will give)
+      - Będą dawali/dawały (They will give)
+
+
